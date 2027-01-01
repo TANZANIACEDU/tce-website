@@ -14,26 +14,30 @@ po_box: P.O. Box 14384
 po_city: Dar es Salaam, Tanzania
 hours:
   en: Monday to Friday, 8:00 AM to 5:00 PM
-  sw: Jumatatu hadi Ijumaa, saa 2:00 asubuhi hadi saa 11:00 jioni
+  sw: Jumatatu hadi Ijumaa, saa 2:00 asubuhi hadi saa 11:00 jioni.
 part_title:
   en: How you can take part
   sw: Unaweza kushiriki vipi?
 part:
-- name:
-    en: Schools
-    sw: Shule
-  text:
-    en: Tell us what your students and teachers need.
-    sw: Tuambie wanafunzi na walimu wako wanahitaji nini.
-- name:
-    en: Volunteers
-    sw: Wanaojitolea
-  text:
-    en: Tell us about your skills and experience. Volunteers carry out our daily work.
-    sw: Tuambie una ujuzi na uzoefu gani. Watu wanaojitolea ndio wanaofanya kazi zetu za kila siku.
-- name:
-    en: Donors and partners
-    sw: Wafadhili na washirika
-  text:
-    en: Ask us about our plans, finances and governance.
-    sw: Tuulize kuhusu mipango yetu, matumizi ya fedha na uongozi wetu.
+  - name:
+      en: Schools
+      sw: Shule
+    text:
+      en: Tell us what your students and teachers need.
+      sw: Tuambie wanafunzi na walimu wako wanahitaji nini.
+  - name:
+      en: Volunteers
+      sw: Wanaojitolea
+    text:
+      en: >-
+        Tell us about your skills and experience. Volunteers carry out our daily
+        work.
+      sw: >-
+        Tuambie una ujuzi na uzoefu gani. Watu wanaojitolea ndio wanaofanya kazi
+        zetu za kila siku.
+  - name:
+      en: Donors and partners
+      sw: Wafadhili na washirika
+    text:
+      en: Ask us about our plans, finances and governance.
+      sw: Tuulize kuhusu mipango yetu, matumizi ya fedha na uongozi wetu.
