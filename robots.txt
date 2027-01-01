@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tce.or.tz/sitemap.xml
