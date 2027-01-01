@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+{% if page.name == "404.html" %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="https://tce.or.tz{{ page.canon }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tce.or.tz{{ page.canon }}">{% endif %}
+<link rel="icon" href="/img/logo-small.webp">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="sw">Nenda kwenye habari kuu</span></a>
+
+<header><div class="in"><a class="brand" href="/index.html"><img src="/img/logo-small.webp" alt="" width="130" height="146"><span>Tanzania Centre<br>for Education</span></a><nav aria-label="Main"><a href="/about.html"{% if page.name == "about.html" %} aria-current=page{% endif %}><span data-l="en">About</span><span data-l="sw">Kuhusu sisi</span></a><a href="/programmes.html"{% if page.name == "programmes.html" %} aria-current=page{% endif %}><span data-l="en">Programmes</span><span data-l="sw">Kazi zetu</span></a><a href="/leadership.html"{% if page.name == "leadership.html" %} aria-current=page{% endif %}><span data-l="en">Leadership</span><span data-l="sw">Uongozi</span></a><a href="/governance.html"{% if page.name == "governance.html" %} aria-current=page{% endif %}><span data-l="en">Governance</span><span data-l="sw">Utawala bora</span></a><a href="/contact.html"{% if page.name == "contact.html" %} aria-current=page{% endif %}><span data-l="en">Contact</span><span data-l="sw">Mawasiliano</span></a></nav><div class="lang" role="group" aria-label="Language / Lugha"><button type="button" data-set="en" aria-pressed="true" lang="en">English</button><button type="button" data-set="sw" aria-pressed="false" lang="sw">Kiswahili</button></div>
+</div></header>
+<main id="main">
+{{ content }}
+{% unless page.nolast %}<section class="last"><div class="in two"><h2><span data-l="en">Work with TCE</span><span data-l="sw">Shirikiana na TCE</span></h2><div class="prose"><p><span data-l="en">Schools, donors, partners and volunteers are welcome to get in touch.</span><span data-l="sw">Shule, wafadhili, washirika na wote mnaopenda kujitolea, karibuni tuwasiliane.</span></p><p><a class="btn" href="/contact.html"><span data-l="en">Contact TCE</span><span data-l="sw">Wasiliana na TCE</span></a></p></div></div></section>
+{% endunless %}
+</main>
+<footer><div class="in"><span>© {{ site.time | date: "%Y" }} Tanzania Centre for Education</span><span>{{ site.data.contact.po_box | escape }}, Dar es Salaam</span></div></footer>
+<script src="/site.js"></script>
+</body>
+</html>
