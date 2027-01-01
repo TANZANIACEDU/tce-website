@@ -80,3 +80,9 @@ footer .in{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-betw
 .ed .ph{width:12rem;aspect-ratio:4/5;margin:0}
 .ed p+p{margin-top:.3rem}
 .ed img{display:block;width:13rem;height:auto}
+figure{margin:0}figure img{display:block;width:100%;height:auto}
+figcaption{padding-top:.6rem;font-size:1rem}
+.feat{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2rem clamp(1.5rem,4vw,3.5rem);margin-top:2rem;align-items:start}
+.feat h3{font-size:1.5rem;margin-bottom:.8rem}.feat p+p{margin-top:1rem}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:2rem}.wide{margin-top:2rem}
+@media(max-width:52rem){.feat,.gal{grid-template-columns:minmax(0,1fr)}}
