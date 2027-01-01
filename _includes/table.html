@@ -1,0 +1,1 @@
+<table class="tb"><thead><tr><th scope="col">{% include t.html v=include.r.table_label %}</th>{% for y in include.r.years %}<th scope="col">{{ y | escape }}</th>{% endfor %}</tr></thead><tbody>{% for w in include.r.rows %}<tr><th scope="row">{% include t.html v=w.label %}</th>{% for f in w.figures %}<td>{{ f | escape }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
