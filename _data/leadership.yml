@@ -1,0 +1,44 @@
+title:
+  en: Leadership
+  sw: Uongozi
+intro:
+  en: The Board sets direction. The Executive Director and managers run the daily work.
+  sw: Bodi inatoa mwongozo. Mkurugenzi Mtendaji na mameneja wanasimamia kazi za kila siku.
+director:
+  name: Yusuf Ogutu
+  photo: /img/executive-director.webp
+  role:
+    en: Executive Director
+    sw: Mkurugenzi Mtendaji
+  text:
+    en: Heads management and answers to the Board.
+    sw: Anaongoza shughuli za TCE na anawajibika kwa Bodi.
+board:
+  title:
+    en: Board of Directors
+    sw: Bodi ya Wakurugenzi
+  text:
+    en: The Board has five founder members and is TCE’s principal governing body. It approves strategy and the annual budget, and oversees risk.
+    sw: Bodi ina wajumbe watano, ambao ndio waanzilishi wa TCE. Ndicho chombo kikuu cha uongozi. Bodi inapitisha mipango na bajeti ya kila mwaka, na inafuatilia mambo yanayoweza kuiletea TCE hasara au matatizo.
+managers_title:
+  en: Management roles
+  sw: Mameneja na kazi zao
+managers:
+- name:
+    en: Programme Manager
+    sw: Meneja wa Programu
+  text:
+    en: Reports to the Executive Director.
+    sw: Anaripoti kwa Mkurugenzi Mtendaji.
+- name:
+    en: Finance Manager
+    sw: Meneja wa Fedha
+  text:
+    en: Reports to the Executive Director.
+    sw: Anaripoti kwa Mkurugenzi Mtendaji.
+- name:
+    en: Administration and Compliance Manager
+    sw: Meneja wa Utawala na Ufuatiliaji wa Kanuni
+  text:
+    en: Reports to the Executive Director and is secretary to the Management Committee.
+    sw: Anaripoti kwa Mkurugenzi Mtendaji. Pia ni katibu wa Kamati ya Menejimenti.

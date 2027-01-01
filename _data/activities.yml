@@ -1,0 +1,37 @@
+entries:
+- title:
+    en: Helping Form Six candidates do better
+    sw: Kuinua ufaulu wa kidato cha sita
+  layout: side
+  text:
+  - en: TCE held a seminar at Imboru Secondary School in Mbulu District, Manyara Region. It aimed to raise the performance of Form Six candidates.
+    sw: TCE iliendesha semina katika Shule ya Sekondari Imboru, wilayani Mbulu, mkoani Manyara. Lengo lilikuwa kuwasaidia watahiniwa wa kidato cha sita kufanya vizuri zaidi kwenye mitihani yao.
+  photos:
+  - image: /img/seminar-imboru-1.webp
+    alt: Students in blue uniforms standing outside their school with Yusuf Ogutu, in a white suit
+    caption:
+      en: Executive Director Yusuf Ogutu with Form Six candidates at Imboru Secondary School.
+      sw: Mkurugenzi Mtendaji Yusuf Ogutu akiwa na watahiniwa wa kidato cha sita wa Shule ya Sekondari Imboru.
+  - image: /img/seminar-imboru-2.webp
+    alt: Students reading papers together at desks; one shirt reads Imboru Secondary School
+    caption:
+      en: Group work during the seminar.
+      sw: Wanafunzi wakifanya kazi kwa vikundi wakati wa semina.
+- title:
+    en: Celebrating students who did well
+    sw: Kuwapongeza wanafunzi waliofanya vizuri
+  layout: grid
+  text:
+  - en: TCE was invited to this State House event as a key partner helping to improve education in Zanzibar.
+    sw: TCE ilialikwa kwenye hafla hii ya Ikulu kama mdau mkubwa anayeshiriki kuboresha elimu Zanzibar.
+  photos:
+  - image: /img/seminar-event-1.webp
+    alt: Students seated around a table under a marquee
+    caption:
+      en: Students at the event, which honoured those who earned Division One in 2024, in Form Four and Form Six.
+      sw: Wanafunzi kwenye hafla ya kuwapongeza waliopata division one mwaka 2024, kidato cha nne na cha sita.
+  - image: /img/seminar-event-2.webp
+    alt: Guests at a table applauding, with students seated behind them
+    caption:
+      en: Guests and students applauding at the same event.
+      sw: Wageni na wanafunzi wakipiga makofi kwenye hafla hiyo.

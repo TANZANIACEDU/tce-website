@@ -1,0 +1,75 @@
+title:
+  en: About TCE
+  sw: Kuhusu TCE
+intro:
+  en: 'Five founders, one shared aim: better quality and better results in secondary education.'
+  sw: 'Waanzilishi watano, lengo moja: elimu bora ya sekondari na ufaulu mzuri zaidi.'
+history_title:
+  en: Our history
+  sw: Historia yetu
+history:
+- en: 'Tanzania Centre for Education (TCE) is a non-governmental organization based in Dar es Salaam. Five founders set it up with one shared aim: to improve the quality and outcomes of secondary education.'
+  sw: 'Tanzania Centre for Education (TCE) ni shirika lisilo la kiserikali lenye ofisi Dar es Salaam. Lilianzishwa na watu watano wenye lengo moja: kuinua kiwango cha elimu ya sekondari na ufaulu wa wanafunzi.'
+- en: Our daily work is carried out by qualified, experienced volunteers. Resources go toward our social mission, not to members as profit.
+  sw: Kazi zetu za kila siku zinafanywa na watu wanaojitolea, wenye sifa na uzoefu. Fedha na mali zetu zinatumika kuihudumia jamii. Hakuna mwanachama anayegawiwa faida.
+timeline:
+- year: '2017'
+  text:
+    en: Established and registered as a non-profit company under Tanzanian law.
+    sw: TCE ilianzishwa na kusajiliwa kama kampuni isiyogawana faida, kwa kufuata sheria za Tanzania.
+- year: '2019'
+  text:
+    en: Changed its legal status to a registered non-governmental organization, following government directives.
+    sw: TCE ilibadili usajili wake na kuwa shirika lisilo la kiserikali (NGO), kwa kufuata maelekezo ya Serikali.
+vision:
+  en: A future in which quality education transforms lives, strengthens communities, and contributes positively to the society.
+  sw: Tunataka kuona elimu bora ikibadilisha maisha ya watu, ikiimarisha jamii na kuleta maendeleo kwa wote.
+mission:
+  en: To support accessible, inclusive, and high-quality education that empowers children, youth, and communities to achieve their full potential.
+  sw: Kuwasaidia watoto, vijana na jamii kupata elimu bora kwa urahisi na bila ubaguzi, ili waweze kutimiza ndoto zao.
+values_title:
+  en: Our values
+  sw: Maadili yetu
+values:
+- name:
+    en: Integrity
+    sw: Uadilifu
+  text:
+    en: We act honestly, ethically and responsibly, and reject corruption, fraud and misconduct.
+    sw: Tunafanya kazi kwa uaminifu na kuwajibika. Hatukubali rushwa, udanganyifu wala utovu wa nidhamu.
+- name:
+    en: Accountability
+    sw: Uwajibikaji
+  text:
+    en: We answer to beneficiaries, donors, government, partners and communities for the resources entrusted to us.
+    sw: Tunawaeleza wanufaika, wafadhili, Serikali, washirika na jamii jinsi tunavyotumia fedha na mali tulizokabidhiwa.
+- name:
+    en: Transparency
+    sw: Uwazi
+  text:
+    en: We communicate openly about our decisions, finances and operations.
+    sw: Tunaeleza wazi maamuzi yetu, matumizi ya fedha na kazi tunazofanya.
+- name:
+    en: Inclusiveness
+    sw: Kumshirikisha kila mtu
+  text:
+    en: Everyone takes part equally, whatever their gender, age, disability, religion, ethnicity or social background.
+    sw: Kila mtu ana nafasi sawa ya kushiriki, bila kujali jinsia, umri, ulemavu, dini, kabila au hali yake ya maisha.
+- name:
+    en: Professionalism
+    sw: Weledi
+  text:
+    en: We hold ourselves to high standards of competence, discipline and efficiency.
+    sw: Tunafanya kazi kwa ujuzi, nidhamu na ufanisi wa hali ya juu.
+- name:
+    en: Respect for human rights
+    sw: Kuheshimu haki za binadamu
+  text:
+    en: We uphold dignity, equality and justice in all our programmes.
+    sw: Tunaheshimu utu, usawa na haki za kila mtu katika kazi zetu zote.
+- name:
+    en: Sustainability
+    sw: Kazi inayodumu
+  text:
+    en: We plan and manage resources so that our work lasts.
+    sw: Tunapanga na kutumia rasilimali zetu vizuri ili kazi yetu iendelee kwa miaka mingi.

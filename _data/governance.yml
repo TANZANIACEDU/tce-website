@@ -1,0 +1,65 @@
+title:
+  en: Governance and accountability
+  sw: Utawala bora na uwajibikaji
+intro:
+  en: Our governance manual sets the rules that the Board, staff and volunteers must follow.
+  sw: Tuna mwongozo wenye kanuni ambazo Bodi, wafanyakazi na wote wanaojitolea wanatakiwa kuzifuata.
+structure_title:
+  en: How TCE is structured
+  sw: Muundo wa uongozi wa TCE
+structure:
+- name:
+    en: General Assembly
+    sw: Mkutano Mkuu
+  text:
+    en: Members meet every year to approve budgets, plans and financial reports, and to appoint the Board.
+    sw: Wanachama hukutana kila mwaka kupitisha bajeti, mipango na taarifa za fedha, na kuteua Bodi.
+- name:
+    en: Board of Directors
+    sw: Bodi ya Wakurugenzi
+  text:
+    en: Approves strategy and the annual budget, and oversees risk.
+    sw: Inapitisha mipango na bajeti ya kila mwaka, na inafuatilia mambo yanayoweza kuiletea TCE hasara au matatizo.
+- name:
+    en: Executive Director
+    sw: Mkurugenzi Mtendaji
+  text:
+    en: Manages programmes, staff and resources.
+    sw: Anasimamia kazi za TCE, wafanyakazi na rasilimali.
+- name:
+    en: Management Committee
+    sw: Kamati ya Menejimenti
+  text:
+    en: Accounts for spending and activities, and makes sure policies are in place.
+    sw: Inatoa maelezo ya matumizi ya fedha na kazi zilizofanyika, na inahakikisha kuna sera za kufuata.
+- name:
+    en: Managers, staff and volunteers
+    sw: Mameneja, wafanyakazi na wanaojitolea
+  text:
+    en: Deliver the work with schools and communities.
+    sw: Wanafanya kazi moja kwa moja na shule na jamii.
+money_title:
+  en: Managing money
+  sw: Jinsi tunavyosimamia fedha
+money_intro:
+  en: 'The manual requires that:'
+  sw: 'Mwongozo wetu unataka:'
+money:
+- en: annual financial statements are audited by external auditors
+  sw: hesabu za fedha zikaguliwe kila mwaka na wakaguzi kutoka nje ya TCE
+- en: audited statements go to relevant stakeholders after the Board approves them
+  sw: hesabu zilizokaguliwa zipelekwe kwa wadau wanaohusika, baada ya Bodi kuzipitisha
+- en: funds are used only to further TCE’s objectives
+  sw: fedha zitumike kwa malengo ya TCE tu
+- en: complete records are kept and stored securely
+  sw: kumbukumbu zote zitunzwe vizuri na mahali salama
+interest_title:
+  en: Acting in TCE’s interest
+  sw: Kutanguliza masilahi ya TCE
+interest:
+- en: Conflicts of interest must be disclosed immediately and entered in a register.
+  sw: Mtu mwenye masilahi binafsi kwenye jambo la TCE lazima aseme mara moja, na jambo hilo liandikwe kwenye daftari maalumu.
+- en: Anyone with a conflict takes no part in the discussion or the decision.
+  sw: Mtu huyo haruhusiwi kushiriki kwenye majadiliano wala uamuzi wa jambo hilo.
+- en: The Board should review its own performance at least every two years.
+  sw: Bodi inatakiwa kujitathmini angalau mara moja kila baada ya miaka miwili.
