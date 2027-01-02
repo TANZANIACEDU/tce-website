@@ -1,5 +1,83 @@
 entries:
 - title:
+    en: Seminars in Mainland Tanzania
+    sw: Semina za Tanzania Bara
+  layout: grid
+  text:
+  - en: 'TCE has also held seminars for students on the Mainland: in Tarime (Mara), Simiyu, Mafia and Rufiji (Pwani), and Mtwara Mikindani (Mtwara).'
+    sw: 'TCE imeendesha semina kwa wanafunzi wa Tanzania Bara pia: Tarime (Mara), Simiyu, Mafia na Rufiji (Pwani), na Mtwara Mikindani (Mtwara).'
+  photos:
+  - image: /img/seminar-tarime-1.webp
+    alt: 'Students in grey sweaters seated in rows in a green-walled classroom'
+    caption:
+      en: 'Tarime: students listening to the session'
+      sw: 'Tarime: wanafunzi wakisikiliza mada'
+  - image: /img/seminar-tarime-2.webp
+    alt: 'Students working in groups while a speaker stands at the back of the classroom'
+    caption:
+      en: 'Tarime: group work'
+      sw: 'Tarime: wanafunzi wakifanya kazi kwa vikundi'
+  - image: /img/seminar-tarime-3.webp
+    alt: 'Smiling students in navy sweaters at desks set out under trees'
+    caption:
+      en: 'Tarime: a seminar held outdoors'
+      sw: 'Tarime: semina iliyofanyika nje, chini ya miti'
+  - image: /img/seminar-simiyu.webp
+    alt: 'A large group of students with visitors, holding exercise books'
+    caption:
+      en: 'Simiyu: students and visitors together'
+      sw: 'Simiyu: wanafunzi wakiwa na wageni wao'
+  - image: /img/seminar-mafia-1.webp
+    alt: 'Many students sitting on the ground in the shade, some writing in exercise books'
+    caption:
+      en: 'Mafia: students taking notes'
+      sw: 'Mafia: wanafunzi wakiandika wakati wa semina'
+  - image: /img/seminar-mafia-2.webp
+    alt: 'Rows of students sitting under a large tree beside a school building'
+    caption:
+      en: 'Mafia: students gathered under a tree'
+      sw: 'Mafia: wanafunzi wamekusanyika chini ya mti'
+  - image: /img/seminar-mafia-3.webp
+    alt: 'Students seen from behind, seated on wooden chairs in a school yard'
+    caption:
+      en: 'Mafia: work under way in the school yard'
+      sw: 'Mafia: wanafunzi wakiendelea na kazi kwenye uwanja wa shule'
+  - image: /img/seminar-rufiji-1.webp
+    alt: 'A speaker holding papers while students write, seated outdoors by a school building'
+    caption:
+      en: 'Rufiji: students writing during the session'
+      sw: 'Rufiji: wanafunzi wakiandika huku mada ikiendelea'
+  - image: /img/seminar-rufiji-2.webp
+    alt: 'Three girls reading a paper together at a desk'
+    caption:
+      en: 'Rufiji: reading a paper together'
+      sw: 'Rufiji: wanafunzi wakisoma karatasi ya maswali pamoja'
+  - image: /img/seminar-rufiji-3.webp
+    alt: 'A speaker in a white cap looking at the work of students at their desks'
+    caption:
+      en: 'Rufiji: looking over students’ work'
+      sw: 'Rufiji: mwezeshaji akiangalia kazi za wanafunzi'
+  - image: /img/seminar-rufiji-4.webp
+    alt: 'A speaker in a yellow shirt beside students reading at their desks'
+    caption:
+      en: 'Rufiji: support while students work'
+      sw: 'Rufiji: wanafunzi wakisaidiwa wanapofanya kazi'
+  - image: /img/seminar-rufiji-5.webp
+    alt: 'A speaker in a black shirt and cap standing in a full classroom'
+    caption:
+      en: 'Rufiji: a full classroom'
+      sw: 'Rufiji: darasa limejaa wanafunzi'
+  - image: /img/seminar-mtwara-1.webp
+    alt: 'Students in blue shirts writing at desks while a speaker walks between the rows'
+    caption:
+      en: 'Mtwara Mikindani: students at work'
+      sw: 'Mtwara Mikindani: wanafunzi wakiendelea na kazi'
+  - image: /img/seminar-mtwara-2.webp
+    alt: 'Girls in green headscarves at desks with a speaker behind them'
+    caption:
+      en: 'Mtwara Mikindani: in the classroom'
+      sw: 'Mtwara Mikindani: wanafunzi wakiwa darasani'
+- title:
     en: Helping Form Six candidates do better
     sw: Kuinua ufaulu wa kidato cha sita
   layout: side
