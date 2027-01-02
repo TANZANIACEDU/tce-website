@@ -91,3 +91,5 @@ figcaption{padding-top:.6rem;font-size:1rem}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem clamp(1.5rem,4vw,3.5rem);margin-top:1.5rem}.cols h3{font-size:1.25rem}.steps{margin:1rem 0 0;padding-left:1.4rem}.steps li{margin-bottom:.8rem}.after{margin-top:1.5rem}
 @media(max-width:52rem){.cols{grid-template-columns:minmax(0,1fr)}}
 .intro{max-width:44rem;margin-top:1rem}
+.pic{padding-block:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pic .in{width:100%;max-width:37rem;margin:0 0 0 auto;align-self:center;padding-block:clamp(2.6rem,6vw,4.5rem)}.pic img{display:block;width:100%;height:100%;min-height:27rem;max-height:34rem;object-fit:cover;object-position:50% 60%}
+@media(max-width:52rem){.pic{grid-template-columns:minmax(0,1fr)}.pic .in{max-width:none}.pic img{height:auto;min-height:0;aspect-ratio:4/3}}

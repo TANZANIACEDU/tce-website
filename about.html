@@ -4,7 +4,7 @@ title: "About TCE | Tanzania Centre for Education"
 description: "The history, vision, mission and values of Tanzania Centre for Education, founded in 2017."
 canon: /about.html
 ---
-{% assign d = site.data.about %}<div class="top"><div class="in"><h1>{% include t.html v=d.title %}</h1><p>{% include t.html v=d.intro %}</p></div></div>
+{% assign d = site.data.about %}{% assign k = d.photo.image | default: "" %}<div class="top{% if k != "" %} pic{% endif %}"><div class="in"><h1>{% include t.html v=d.title %}</h1><p>{% include t.html v=d.intro %}</p></div>{% if k != "" %}<img src="{{ k }}" alt="{{ d.photo.alt | escape }}">{% endif %}</div>
 <section class=""><div class="in two"><h2>{% include t.html v=d.history_title %}</h2><div class="prose">{% for x in d.history %}<p>{% include t.html v=x %}</p>{% endfor %}<ol class="time">{% for x in d.timeline %}<li><b>{{ x.year | escape }}</b>{% include t.html v=x.text %}</li>{% endfor %}</ol></div></div></section>
 <section class="pale"><div class="in two"><h2><span data-l="en">Our vision</span><span data-l="sw">Dira yetu</span></h2><div class="prose"><p class="big">{% include t.html v=d.vision %}</p></div></div></section>
 <section class=""><div class="in two"><h2><span data-l="en">Our mission</span><span data-l="sw">Dhamira yetu</span></h2><div class="prose"><p class="big">{% include t.html v=d.mission %}</p></div></div></section>
